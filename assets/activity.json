@@ -1,9 +1,9 @@
 {
   "login": "vishsant",
   "name": "Vishnu Santhosh",
-  "updated": "2026-12-19 10:50 UTC",
-  "from": "2026-11-20",
-  "to": "2026-12-19",
+  "updated": "2026-12-20 10:53 UTC",
+  "from": "2026-11-21",
+  "to": "2026-12-20",
   "commits": 0,
   "prs": 0,
   "issues": 0,
@@ -11,45 +11,6 @@
   "repositories": 0,
   "active_days": 0,
   "calendar": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-12-14",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-15",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-16",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-17",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-18",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-19",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-20",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -2073,6 +2034,15 @@
         },
         {
           "date": "2026-12-19",
+          "contributionCount": 0,
+          "color": "#ebedf0"
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-20",
           "contributionCount": 0,
           "color": "#ebedf0"
         }
